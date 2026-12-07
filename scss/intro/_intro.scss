@@ -1,0 +1,127 @@
+// Секция 1 страницы «О нас»: картинка с заголовком + текстовый блок с градиентом
+
+.intro {
+  position: relative;
+  z-index: 1;
+  max-width: 1782px;
+  margin: 74px auto 0;
+  border-radius: 80px;
+  overflow: hidden;
+}
+
+/* Картинка с заголовком поверх */
+.intro__hero {
+  position: relative;
+  height: 838px;
+}
+
+.intro__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+}
+
+.intro__title {
+  position: relative;
+  z-index: 1;
+  max-width: 1150px;
+  padding-top: 10px;
+  font: 800 128px/140px $font-heading;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Текстовый блок: сплошной градиент сверху вниз */
+.intro__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 45px;
+  height: 720px;
+  padding: 42px 187px 0;
+  background: linear-gradient(180deg, #686868 0%, #1d4141 48%, #000d22 100%);
+}
+
+.intro__lead {
+  max-width: 1028px;
+  font: 800 32px/45px $font-heading;
+  color: #fff;
+  text-align: center;
+}
+
+.intro__paragraph {
+  max-width: 1284px;
+  font: 200 32px/51px "Inter", sans-serif;
+  color: #fff;
+  text-align: center;
+}
+
+/* Планшет */
+@media (max-width: 1200px) {
+  .intro {
+    margin-top: 40px;
+    border-radius: 40px;
+  }
+
+  .intro__hero {
+    height: 480px;
+  }
+
+  .intro__title {
+    max-width: 90%;
+    font-size: 72px;
+    line-height: 1.1;
+  }
+
+  .intro__text {
+    height: auto;
+    padding: 40px 30px;
+  }
+
+  .intro__lead {
+    font-size: 24px;
+    line-height: 34px;
+  }
+
+  .intro__paragraph {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+/* Телефон */
+@media (max-width: 768px) {
+  .intro {
+    margin-top: 20px;
+    border-radius: 24px;
+  }
+
+  .intro__hero {
+    height: 320px;
+  }
+
+  .intro__title {
+    font-size: clamp(28px, 8vw, 44px);
+    line-height: 1.1;
+    padding: 10px;
+  }
+
+  .intro__text {
+    gap: 25px;
+    padding: 30px 20px;
+  }
+
+  .intro__lead {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .intro__paragraph {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
