@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gran Gaming — вакансии</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page page--careers">
+
+    <!-- Хедер (скопирован с главной) -->
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="index.html">
+          <img src="img/logo.png" alt="Логотип Gran Gaming">
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__item"><a class="header__link" href="index.html">ИГРЫ</a></li>
+            <li class="header__item"><a class="header__link" href="about.html">О НАС</a></li>
+            <li class="header__item"><a class="header__link" href="careers.html">КАРЬЕРА</a></li>
+            <li class="header__item"><a class="header__link" href="#">КОНТАКТЫ</a></li>
+          </ul>
+        </nav>
+
+        <a class="header__button" href="#">Скачать Game Center</a>
+
+        <a class="header__menu" href="#">
+          <img src="img/menu.png" alt="Открыть меню">
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Герой: картинка + оверлей + кнопка к вакансиям -->
+      <section class="jobhero">
+        <img class="jobhero__image" src="img/vac-hero.png" alt="Офис Gran Gaming">
+        <div class="jobhero__overlay" aria-hidden="true"></div>
+
+        <div class="jobhero__inner">
+          <h1 class="jobhero__title">Присоединяйся к команде<br>Gran Game Center</h1>
+
+          <div class="jobhero__bottom">
+            <p class="jobhero__subtitle">
+              Крупный разработчик игр, контента и платформ для гейминга
+            </p>
+            <a class="jobhero__button" href="#vacancies">Подобрать вакансию</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Что важно для тебя? -->
+      <section class="values">
+        <h2 class="values__title">Что важно для тебя?</h2>
+
+        <div class="values__row">
+          <article class="values__card">
+            <img class="values__icon" src="img/vac-icon1.png" alt="">
+            <div class="values__body">
+              <h3 class="values__name">Проактивность</h3>
+              <p class="values__text">Творческий подход и свобода идей.</p>
+            </div>
+          </article>
+
+          <article class="values__card">
+            <img class="values__icon" src="img/vac-icon2.png" alt="">
+            <div class="values__body">
+              <h3 class="values__name">Экспертность</h3>
+              <p class="values__text">Постоянное развитие и обмен знаниями.</p>
+            </div>
+          </article>
+
+          <article class="values__card">
+            <img class="values__icon" src="img/vac-icon3.png" alt="">
+            <div class="values__body">
+              <h3 class="values__name">Человечность</h3>
+              <p class="values__text">Gran Gaming — это прежде всего комьюнити.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="values__row values__row--wide">
+          <article class="values__card">
+            <img class="values__icon" src="img/vac-icon4.png" alt="">
+            <div class="values__body">
+              <h3 class="values__name">Драйв и Результат</h3>
+              <p class="values__text">
+                Быть успешными и задавать тренды в своем деле.
+                Абсолютный професионализм в своем деле
+              </p>
+            </div>
+          </article>
+
+          <article class="values__card">
+            <img class="values__icon" src="img/vac-icon5.png" alt="">
+            <div class="values__body">
+              <h3 class="values__name">Командность</h3>
+              <p class="values__text">Для нас не существует чужих задач.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="values__paragraph">
+          Если ты мысленно поставил галочку под каждым из этих пунктов, то Gran Gaming —
+          это для тебя! Ведь это наши основные ценности, и именно люди, готовые их
+          с нами разделить, составляют нашу большую, сплочённую команду.<br>
+          Хочешь стать её частью? Откликайся на наши вакансии.
+        </p>
+      </section>
+
+      <!-- Секция Вакансии (якорь для кнопки «Подобрать вакансию») -->
+      <section class="jobs" id="vacancies">
+        <h2 class="jobs__title">Вакансии</h2>
+
+        <input class="jobs__search" type="search" placeholder="поиск по вакансиям...">
+
+        <div class="jobs__filters">
+          <select class="jobs__select">
+            <option selected>Направление</option>
+            <option>development</option>
+            <option>infrastructure</option>
+            <option>marketing</option>
+            <option>general</option>
+            <option>art</option>
+          </select>
+
+          <select class="jobs__select">
+            <option selected>Опыт работы</option>
+            <option>Без опыта</option>
+            <option>До одного года</option>
+            <option>От 1 до 2 лет</option>
+            <option>От 2 до 5 лет</option>
+            <option>Больше пяти лет</option>
+          </select>
+
+          <select class="jobs__select">
+            <option selected>Локация</option>
+            <option>Минск</option>
+            <option>Минская область</option>
+            <option>Брестская область</option>
+            <option>Витебская область</option>
+            <option>Гомельская область</option>
+            <option>Гродненская область</option>
+            <option>Могилёвская область</option>
+            <option>Москва</option>
+          </select>
+        </div>
+
+        <p class="jobs__count">свободных вакансий: 35</p>
+
+        <div class="jobs__checks">
+          <label class="jobs__check">
+            <input class="jobs__input" type="checkbox">
+            стажировка
+          </label>
+          <label class="jobs__check">
+            <input class="jobs__input" type="checkbox">
+            руководящая роль
+          </label>
+        </div>
+
+        <div class="jobs__list">
+          <!-- Две узкие карточки -->
+          <div class="jobs__row">
+            <article class="jobs__card jobs__card--half jobs__card--red">
+              <h3 class="jobs__name">Старший серверный разработчик</h3>
+              <div class="jobs__meta">
+                <span class="jobs__tag">development</span>
+                <span class="jobs__tag">general</span>
+                <span class="jobs__tag">опыт работы: >4 лет</span>
+                <span class="jobs__tag">Москва</span>
+              </div>
+              <p class="jobs__desc">
+                Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+                серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+                распределение потоков данных и обеспечение стабильности сервисов игровой
+                платформы. Решение сложных инженерных задач, настройка микросервисного
+                взаимодействия и развитие ключевых технологических решений в сильной
+                технической команде.
+              </p>
+            </article>
+
+            <article class="jobs__card jobs__card--half jobs__card--red">
+              <h3 class="jobs__name">Инженер по информационной безопасности</h3>
+              <div class="jobs__meta">
+                <span class="jobs__tag">general</span>
+                <span class="jobs__tag">опыт работы: >5 лет</span>
+                <span class="jobs__tag">Минск</span>
+              </div>
+              <p class="jobs__desc">
+                Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+                серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+                распределение потоков данных и обеспечение стабильности сервисов игровой
+                платформы. Решение сложных инженерных задач, настройка микросервисного
+                взаимодействия и развитие ключевых технологических решений в сильной
+                технической команде.
+              </p>
+            </article>
+          </div>
+
+          <!-- Пять широких карточек -->
+          <article class="jobs__card jobs__card--teal">
+            <h3 class="jobs__name">Python-разработчик</h3>
+            <div class="jobs__meta">
+              <span class="jobs__tag">Infrustructure</span>
+              <span class="jobs__tag">опыт работы: >1 лет</span>
+              <span class="jobs__tag">Минск</span>
+            </div>
+            <p class="jobs__desc">
+              Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+              серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+              распределение потоков данных и обеспечение стабильности сервисов игровой
+              платформы. Решение сложных инженерных задач, настройка микросервисного
+              взаимодействия и развитие ключевых технологических решений в сильной
+              технической команде.
+            </p>
+          </article>
+
+          <article class="jobs__card jobs__card--blue">
+            <h3 class="jobs__name">Аналитик игровых данных</h3>
+            <div class="jobs__meta">
+              <span class="jobs__tag">development</span>
+              <span class="jobs__tag">опыт работы: >3 лет</span>
+              <span class="jobs__tag">Минск</span>
+              <span class="jobs__tag">Москва</span>
+            </div>
+            <p class="jobs__desc">
+              Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+              серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+              распределение потоков данных и обеспечение стабильности сервисов игровой
+              платформы. Решение сложных инженерных задач, настройка микросервисного
+              взаимодействия и развитие ключевых технологических решений в сильной
+              технической команде.
+            </p>
+          </article>
+
+          <article class="jobs__card jobs__card--teal">
+            <h3 class="jobs__name">Server Developer (Python/C++)</h3>
+            <div class="jobs__meta">
+              <span class="jobs__tag">Infrustructure</span>
+              <span class="jobs__tag">опыт работы: >2 лет</span>
+              <span class="jobs__tag">Минск</span>
+              <span class="jobs__tag">Москва</span>
+              <span class="jobs__tag">Брест</span>
+            </div>
+            <p class="jobs__desc">
+              Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+              серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+              распределение потоков данных и обеспечение стабильности сервисов игровой
+              платформы. Решение сложных инженерных задач, настройка микросервисного
+              взаимодействия и развитие ключевых технологических решений в сильной
+              технической команде.
+            </p>
+          </article>
+
+          <article class="jobs__card jobs__card--gray">
+            <h3 class="jobs__name">Менеджер внутриигрового магазина</h3>
+            <div class="jobs__meta">
+              <span class="jobs__tag">general</span>
+              <span class="jobs__tag">опыт работы: >5 лет</span>
+              <span class="jobs__tag">Москва</span>
+              <span class="jobs__tag">Орша</span>
+            </div>
+            <p class="jobs__desc">
+              Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+              серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+              распределение потоков данных и обеспечение стабильности сервисов игровой
+              платформы. Решение сложных инженерных задач, настройка микросервисного
+              взаимодействия и развитие ключевых технологических решений в сильной
+              технической команде.
+            </p>
+          </article>
+
+          <article class="jobs__card jobs__card--blue">
+            <h3 class="jobs__name">Аналитик игровых данных</h3>
+            <div class="jobs__meta">
+              <span class="jobs__tag">development</span>
+              <span class="jobs__tag">опыт работы: >3 лет</span>
+              <span class="jobs__tag">Минск</span>
+              <span class="jobs__tag">Москва</span>
+            </div>
+            <p class="jobs__desc">
+              Проектирование и поддержка отказоустойчивой архитектуры высоконагруженных
+              серверных систем для миллионов пользователей. Оптимизация сетевого кода,
+              распределение потоков данных и обеспечение стабильности сервисов игровой
+              платформы. Решение сложных инженерных задач, настройка микросервисного
+              взаимодействия и развитие ключевых технологических решений в сильной
+              технической команде.
+            </p>
+          </article>
+        </div>
+
+        <button class="jobs__more" type="button">Показать еще</button>
+
+        <div class="jobs__resume">
+          <h3 class="jobs__resume-title">Нет подходящей вакансии?</h3>
+          <p class="jobs__resume-text">
+            Отправь нам своё резюме, возможно, у нас есть что-то интересное для тебя
+          </p>
+          <button class="jobs__resume-button" type="button">Отправить резюме</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="footer__inner">
+
+        <div class="footer__brand">
+          <img class="footer__logo" src="img/logo.png" alt="Логотип Gran Gaming">
+          <span class="footer__name">Gran Gaming</span>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Ссылки</h4>
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#">Центр поддержки</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">политика конфидециальности</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Gran Game Center</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Контакты</h4>
+          <ul class="footer__list">
+            <li class="footer__contact"><img src="img/icon-phone.png" alt="Телефон">+375 (44) 747-65-58</li>
+            <li class="footer__contact"><img src="img/icon-email.png" alt="Почта">Grangamesup@gmail.com</li>
+            <li class="footer__contact"><img src="img/icon-place.png" alt="Адрес">Владислава Сырокомли 12</li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Соц-сети</h4>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-instagram.png" alt="">GraaanGames.oficial</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-facebook.png" alt="">GGoficial</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-telegram.png" alt="">GGchanel.ofic</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

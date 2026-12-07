@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gran Gaming — главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Хедер -->
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="index.html">
+          <img src="img/logo.png" alt="Логотип Gran Gaming">
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__item"><a class="header__link" href="#">ИГРЫ</a></li>
+            <li class="header__item"><a class="header__link" href="about.html">О НАС</a></li>
+            <li class="header__item"><a class="header__link" href="careers.html">КАРЬЕРА</a></li>
+            <li class="header__item"><a class="header__link" href="#">КОНТАКТЫ</a></li>
+          </ul>
+        </nav>
+
+        <a class="header__button" href="#">Скачать Game Center</a>
+
+        <a class="header__menu" href="#">
+          <img src="img/menu.png" alt="Открыть меню">
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- наши игры любят миллионы -->
+      <section class="hero">
+        <div class="hero__card">
+          <img class="hero__image" src="img/gamepad.png" alt="Игровой геймпад">
+
+          <h1 class="hero__title">
+            НАШИ ИГРЫ<br>ЛЮБЯТ МИЛЛИОНЫ
+          </h1>
+
+          <a class="hero__button" href="about.html">
+            О нас
+            <img class="hero__arrow" src="img/arrow.png" alt="">
+          </a>
+        </div>
+      </section>
+
+      <!-- Gran Gaming — больше, чем просто игры -->
+      <section class="about" id="about">
+        <h2 class="about__title">
+          Gran Gaming — больше,<br>чем просто игры
+        </h2>
+
+        <p class="about__text">
+          Мы создаем единую экосистему для геймеров, объединяющую масштабные
+          многопользовательские проекты, независимые хиты и многомиллионное
+          сообщество. Gran Gaming — это не только разработка, но и технологичная
+          платформа: наш собственный Game Center обеспечивает максимальную скорость
+          загрузки, стабильное подключение и удобный доступ к любимым вселенным.
+          Играйте, общайтесь и побеждайте вместе с нами!
+        </p>
+
+        <!-- Кнопка для мобильной версии -->
+        <a class="about__button" href="about.html">
+          О нас
+          <img class="about__arrow" src="img/arrow.png" alt="">
+        </a>
+      </section>
+      <!-- Секция: Все новости -->
+      <section class="news">
+        <div class="news__grid">
+
+          <article class="news__card news__card--tall">
+            <img class="news__image" src="img/news-1.png" alt="Новость">
+            <div class="news__body">
+              <span class="news__date">29.06.2026</span>
+              <p class="news__text">Голос комьюнити: разработчики сообщили о выходе новой локации опираясь на ваши отзывы в соц-сетях</p>
+            </div>
+          </article>
+
+          <div class="news__column">
+            <article class="news__card news__card--wide">
+              <img class="news__image news__image--side" src="img/news-2.png" alt="Новость">
+              <div class="news__body news__body--side">
+                <span class="news__date">30.06.2026</span>
+                <p class="news__text">Главная коллаборация года! Наша команда начала сотрудничать с Международной федерацией хоккея и Миром танков</p>
+              </div>
+            </article>
+
+            <article class="news__card news__card--small">
+              <img class="news__image news__image--small" src="img/news-3.png" alt="Новость">
+              <div class="news__body news__body--small">
+                <span class="news__date">30.06.2026</span>
+                <p class="news__text">Новый официальный Twitch канал. Различные ивенты и обновления теперь можно наблюдать на прямой трансляции.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <a class="news__button" href="#">
+          Все новости
+          <img class="news__arrow" src="img/arrow.png" alt="">
+        </a>
+      </section>
+
+      <!-- Секция: Работа в Гран Гейминг -->
+      <section class="work">
+        <h2 class="work__title">Работа в Гран Гейминг</h2>
+
+        <a class="work__button" href="careers.html">Перейти к вакансиям</a>
+
+        <div class="work__search">
+          <input class="work__input" type="text" placeholder="Поиск по вакансиям...">
+          <button class="work__submit" type="button">Найти</button>
+        </div>
+
+        <ul class="work__list">
+          <li class="work__vacancy">
+            <h3 class="work__name">Менеджер по продажам</h3>
+            <span class="work__tag">infrastructure</span>
+          </li>
+          <li class="work__vacancy">
+            <h3 class="work__name">Инженер программист</h3>
+            <span class="work__tag">development</span>
+          </li>
+          <li class="work__vacancy">
+            <h3 class="work__name">Технический директор</h3>
+            <span class="work__tag">general</span>
+          </li>
+          <li class="work__vacancy">
+            <h3 class="work__name">Технический директор</h3>
+            <span class="work__tag">general</span>
+          </li>
+        </ul>
+
+        <div class="work__all">
+          <div class="work__count">
+            <span class="work__label">Все вакансии</span>
+            <span class="work__number">35</span>
+          </div>
+          <ul class="work__tags">
+            <li class="work__pill">development</li>
+            <li class="work__pill">infrastructure</li>
+            <li class="work__pill">marketing</li>
+            <li class="work__pill">general</li>
+            <li class="work__pill">art</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="footer__inner">
+
+        <div class="footer__brand">
+          <img class="footer__logo" src="img/logo.png" alt="Логотип Gran Gaming">
+          <span class="footer__name">Gran Gaming</span>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Ссылки</h4>
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#">Центр поддержки</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">политика конфидециальности</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Gran Game Center</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Контакты</h4>
+          <ul class="footer__list">
+            <li class="footer__contact"><img src="img/icon-phone.png" alt="Телефон">+375 (44) 747-65-58</li>
+            <li class="footer__contact"><img src="img/icon-email.png" alt="Почта">Grangamesup@gmail.com</li>
+            <li class="footer__contact"><img src="img/icon-place.png" alt="Адрес">Владислава Сырокомли 12</li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Соц-сети</h4>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-instagram.png" alt="">GraaanGames.oficial</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-facebook.png" alt="">GGoficial</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-telegram.png" alt="">GGchanel.ofic</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
