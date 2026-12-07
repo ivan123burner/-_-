@@ -1,0 +1,561 @@
+// Страница «Вакансии» (careers.html)
+// Круги, герой, «Что важно для тебя?», секция вакансий
+
+// ——— Герой ———
+.jobhero {
+  position: relative;
+  z-index: 1;
+  height: 1050px;
+  overflow: hidden;
+}
+
+.jobhero__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+// Оверлей: прозрачный сверху → циан снизу
+.jobhero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #00aaff 100%);
+}
+
+.jobhero__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 69px 200px 68px;
+}
+
+.jobhero__title {
+  max-width: 1520px;
+  margin: 0 auto;
+  font: 800 96px/105px $font-heading;
+  color: #fff;
+  text-align: center;
+}
+
+.jobhero__bottom {
+  margin-top: auto;
+}
+
+.jobhero__subtitle {
+  max-width: 1070px;
+  padding: 10px;
+  font: 700 40px/44px $font-heading;
+  color: #fff;
+}
+
+// Оранжевая кнопка «Подобрать вакансию» — ведёт к секции #vacancies
+.jobhero__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 320px;
+  height: 62px;
+  margin-top: 33px;
+  background: #f48245;
+  border-radius: 12px;
+  font: 700 20px/22px $font-heading;
+  color: #fff;
+
+  &:hover {
+    background: #f69260;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+// ——— Что важно для тебя? ———
+// Блок заканчивается на абзаце; по бокам отступ 23px у карточек и текста
+.values {
+  position: relative;
+  z-index: 1;
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 54px 23px 40px;
+  background: linear-gradient(180deg, #013278 0%, #95a6df 100%);
+  border-radius: 80px;
+}
+
+.values__title {
+  font: 800 96px/105px $font-heading;
+  color: #fff;
+  text-align: center;
+}
+
+.values__row {
+  display: flex;
+  gap: 23px;
+  margin-top: 24px;
+}
+
+.values__row--wide .values__card {
+  flex: 1;
+}
+
+// Карточка-ценность
+.values__card {
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+  padding: 40px 27px;
+  background: linear-gradient(180deg, #4b8dea 0%, #8bbaff 100%);
+  border-radius: 30px;
+}
+
+.values__icon {
+  position: absolute;
+  top: 18px;
+  right: 29px;
+  height: 142px;
+  width: auto;
+  object-fit: contain;
+}
+
+.values__name {
+  font: 700 36px/1.2 "Inter", sans-serif;
+  color: #fff;
+}
+
+.values__text {
+  max-width: 327px;
+  margin-top: 51px;
+  font: 200 28px/1.2 "Inter", sans-serif;
+  color: #fff;
+}
+
+.values__row--wide .values__text {
+  max-width: 384px;
+  margin-top: 34px;
+}
+
+.values__paragraph {
+  max-width: 1520px;
+  margin-top: 45px;
+  font: 200 31px/34px "Inter", sans-serif;
+  color: #fff;
+}
+
+// ——— Секция «Вакансии» (#vacancies) ———
+// Отдельный блок: начинается сразу после панели «Что важно»
+.jobs {
+  position: relative;
+  z-index: 1;
+  max-width: 1529px;
+  margin: 40px auto 0;
+}
+
+.jobs__title {
+  font: 800 96px/105px $font-heading;
+  color: #fff;
+  text-align: center;
+}
+
+// Поле поиска (интерактивное, без логики)
+.jobs__search {
+  display: block;
+  width: 494px;
+  max-width: 100%;
+  height: 68px;
+  margin: 52px auto 0;
+  padding: 0 70px 0 30px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23999999' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M16 16l6 6'/%3E%3C/svg%3E") no-repeat right 26px center;
+  background-size: 28px 28px;
+  border: none;
+  border-radius: 7px;
+  font: 700 20px $font-heading;
+  color: #333;
+
+  &::placeholder {
+    color: #999;
+    opacity: 1;
+  }
+
+  &:focus {
+    outline: 2px solid #f48245;
+  }
+}
+
+// Три выпадающих списка
+.jobs__filters {
+  display: flex;
+  gap: 20px;
+  margin-top: 62px;
+}
+
+.jobs__select {
+  flex: 1;
+  height: 64px;
+  padding: 0 60px 0 30px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23999999' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 26px center;
+  background-size: 24px 24px;
+  border: none;
+  border-radius: 7px;
+  font: 700 20px $font-heading;
+  color: #999;
+  cursor: pointer;
+  appearance: none;
+
+  &:focus {
+    outline: 2px solid #f48245;
+  }
+}
+
+.jobs__count {
+  margin-top: 12px;
+  font: 700 24px/26px $font-heading;
+  color: #fff;
+  text-align: center;
+}
+
+// Чекбоксы — настоящие input'ы, ставятся галочкой кликом (без JS, только CSS)
+.jobs__checks {
+  width: fit-content;
+  margin: 22px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.jobs__check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 24px/1 $font-heading;
+  color: #fff;
+  cursor: pointer;
+}
+
+.jobs__input {
+  appearance: none;
+  display: block;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  background: transparent;
+  border: 2px solid #fff;
+  cursor: pointer;
+
+  // галочка появляется при клике
+  &:checked {
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23013278' stroke-width='4'%3E%3Cpath d='M4 12l5 5 11-11'/%3E%3C/svg%3E") no-repeat center;
+    background-size: 16px 16px;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #f48245;
+    outline-offset: 2px;
+  }
+}
+
+// Список вакансий
+.jobs__list {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 68px;
+}
+
+.jobs__row {
+  display: flex;
+  gap: 45px;
+  margin-bottom: -4px;
+}
+
+.jobs__card {
+  padding: 22px 30px;
+  color: #fff;
+
+  // широкие карточки
+  &.jobs__card--teal { background: linear-gradient(90deg, #000000 0%, #6b9097 100%); }
+  &.jobs__card--blue { background: linear-gradient(90deg, #000000 0%, #95a6df 100%); }
+  &.jobs__card--gray { background: linear-gradient(90deg, #000000 0%, #898c97 100%); }
+  &.jobs__card--red  { background: linear-gradient(90deg, #741f28 0%, #898c97 100%); }
+}
+
+.jobs__card--half {
+  flex: 1;
+  min-height: 276px;
+}
+
+.jobs__card--teal,
+.jobs__card--blue,
+.jobs__card--gray {
+  min-height: 218px;
+}
+
+.jobs__name {
+  font: 700 24px/26px $font-heading;
+  color: #f5f5f5;
+}
+
+.jobs__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 29px;
+}
+
+.jobs__tag {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 20px;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  font: 300 20px/1 "Inter", sans-serif;
+  color: #fff;
+}
+
+.jobs__desc {
+  margin-top: 19px;
+  font: 300 18px/20px "Inter", sans-serif;
+  color: #fff;
+}
+
+// Кнопка «Показать еще» (неактивная)
+.jobs__more {
+  display: block;
+  width: 374px;
+  max-width: 100%;
+  height: 74px;
+  margin: 65px auto 0;
+  background: #013278;
+  border: none;
+  border-radius: 12px;
+  font: 800 24px "Inter", sans-serif;
+  color: #fff;
+  cursor: pointer;
+
+  &:hover {
+    background: #0246a8;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+// Блок «Нет подходящей вакансии?»
+.jobs__resume {
+  margin-top: 65px;
+  padding: 76px 20px;
+  background: linear-gradient(90deg, rgba(129, 159, 154, 0.4) 14%, #95a6df 57%, #4f5776 100%);
+  border-radius: 30px;
+  text-align: center;
+}
+
+.jobs__resume-title {
+  font: 500 40px/40px "Inter", sans-serif;
+  color: #fff;
+}
+
+.jobs__resume-text {
+  max-width: 923px;
+  margin: 44px auto 0;
+  font: 500 24px/1 "Inter", sans-serif;
+  color: #fff;
+}
+
+.jobs__resume-button {
+  display: block;
+  width: 434px;
+  max-width: 100%;
+  height: 74px;
+  margin: 44px auto 0;
+  background: #013278;
+  border: none;
+  border-radius: 12px;
+  font: 800 24px "Inter", sans-serif;
+  color: #fff;
+  cursor: pointer;
+
+  &:hover {
+    background: #0246a8;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+// ——— Планшет ———
+@media (max-width: 1200px) {
+  .jobhero {
+    height: 700px;
+  }
+
+  .jobhero__inner {
+    padding: 50px 40px;
+  }
+
+  .jobhero__title {
+    font-size: 64px;
+    line-height: 1.1;
+  }
+
+  .jobhero__subtitle {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .values {
+    border-radius: 40px;
+    padding-top: 40px;
+  }
+
+  .values__title,
+  .jobs__title {
+    font-size: 64px;
+  }
+
+  .values__row {
+    flex-wrap: wrap;
+  }
+
+  .values__card {
+    flex: 0 0 calc(50% - 12px);
+    min-height: 260px;
+    padding-bottom: 30px;
+  }
+
+  .values__text,
+  .values__row--wide .values__text {
+    max-width: none;
+  }
+
+  .values__paragraph {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .jobs__filters {
+    flex-wrap: wrap;
+    margin-top: 40px;
+  }
+
+  .jobs__select {
+    flex: 1 1 calc(50% - 10px);
+  }
+
+  .jobs__row {
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+
+  .jobs__card--half {
+    min-height: auto;
+  }
+}
+
+// ——— Телефон ———
+@media (max-width: 768px) {
+  .jobhero {
+    height: 560px;
+  }
+
+  .jobhero__inner {
+    padding: 30px 20px;
+  }
+
+  .jobhero__title {
+    font-size: clamp(28px, 8vw, 44px);
+  }
+
+  .jobhero__subtitle {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .jobhero__button {
+    width: 100%;
+  }
+
+  .values {
+    border-radius: 24px;
+    padding: 30px 20px;
+  }
+
+  .values__title,
+  .jobs__title {
+    font-size: clamp(30px, 8vw, 48px);
+  }
+
+  .values__card {
+    flex: 0 0 100%;
+    padding: 20px;
+  }
+
+  .values__icon {
+    height: 90px;
+    top: 14px;
+    right: 14px;
+  }
+
+  .values__name {
+    font-size: 26px;
+  }
+
+  .values__text {
+    margin-top: 20px;
+    font-size: 20px;
+  }
+
+  .values__paragraph {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .jobs__search {
+    width: 100%;
+  }
+
+  .jobs__select {
+    flex: 1 1 100%;
+  }
+
+  .jobs__meta {
+    gap: 6px;
+  }
+
+  .jobs__tag {
+    height: 32px;
+    padding: 0 14px;
+    font-size: 16px;
+  }
+
+  .jobs__more,
+  .jobs__resume-button {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .jobs__resume {
+    padding: 40px 20px;
+    margin-top: 40px;
+  }
+
+  .jobs__resume-title {
+    font-size: 28px;
+    line-height: 32px;
+  }
+
+  .jobs__resume-text {
+    font-size: 18px;
+    margin-top: 24px;
+  }
+
+  .jobs__resume-button {
+    margin-top: 24px;
+  }
+}
