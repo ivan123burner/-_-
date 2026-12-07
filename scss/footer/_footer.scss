@@ -1,0 +1,154 @@
+// Футер: фон как у хедера, 4 колонки
+
+.footer {
+  position: relative;
+  z-index: 2;
+  margin-top: 117px;
+  padding: 40px 0;
+  background: #b8d3ff;
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1739px;
+  margin: 0 auto;
+}
+
+/* Колонка 1: логотип + название */
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 310px;
+}
+
+.footer__logo {
+  width: 164px;
+  height: auto;
+  object-fit: contain;
+}
+
+.footer__name {
+  font: 800 48px/1 "Inter", sans-serif;
+  color: #023279;
+}
+
+/* Остальные колонки */
+.footer__col {
+  width: 404px;
+  padding-left: 10px;
+}
+
+.footer__title {
+  margin: 0 0 12px;
+  font: 300 36px/1 "Inter", sans-serif;
+  color: #04132b;
+  text-align: left;
+}
+
+.footer__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Ссылки: строки по 40px */
+.footer__link {
+  display: block;
+  padding: 10px 0;
+  font: 300 20px/1 "Inter", sans-serif;
+  color: #04132b;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+/* Контакты: иконка 30×30 + текст, строки по 50px */
+.footer__contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  font: 300 20px/1 "Inter", sans-serif;
+  color: #04132b;
+}
+
+.footer__contact img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* Соцсети: пилюли #A6C1E8, радиус 16 */
+.footer__item {
+  margin-bottom: 15px;
+}
+
+.footer__social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  height: 40px;
+  padding: 0 23px;
+  background: #a6c1e8;
+  border-radius: 16px;
+  font: 300 20px/1 "Inter", sans-serif;
+  color: #04132b;
+  text-decoration: none;
+
+  img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+  }
+
+  &:hover {
+    background: #8fb3e0;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+/* Планшет */
+@media (max-width: 1200px) {
+  .footer__inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .footer__brand {
+    width: 100%;
+  }
+
+  .footer__col {
+    width: 280px;
+    padding-left: 0;
+  }
+}
+
+/* Телефон */
+@media (max-width: 768px) {
+  .footer__name {
+    font-size: 32px;
+  }
+
+  .footer__title {
+    font-size: 28px;
+  }
+
+  .footer__col {
+    width: 100%;
+  }
+}
