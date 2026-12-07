@@ -1,0 +1,116 @@
+// Секция 2 страницы «О нас»: Наша история — 6 карточек + соединительные стрелки
+
+.history {
+  position: relative;
+  z-index: 1;
+  max-width: 1783px;
+  margin: 84px auto 0;
+}
+
+.history__title {
+  font: 800 118px/1 $font-heading;
+  color: #fff;
+  text-align: center;
+}
+
+/* Обёрточка для карточек и линий-стрелок */
+.history__flow {
+  position: relative;
+  margin-top: 68px;
+}
+
+.history__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 71px;
+}
+
+.history__row--second {
+  margin-top: 119px;
+}
+
+/* Карточка 547×370 */
+.history__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  min-height: 370px;
+  padding: 19px 41px;
+  background: #023279;
+  border-radius: 40px;
+  text-align: center;
+}
+
+.history__year {
+  min-width: 138px;
+  padding: 10px 20px;
+  background: #04132b;
+  border-radius: 30px;
+  font: 300 32px/51px "Inter", sans-serif;
+  color: #fff;
+  text-align: center;
+}
+
+.history__name {
+  margin-top: 10px;
+  font: 600 32px/51px "Inter", sans-serif;
+  color: #fff;
+}
+
+.history__text {
+  margin-top: 5px;
+  font: 300 16px/25px "Inter", sans-serif;
+  color: #fff;
+}
+
+/* Планшет */
+@media (max-width: 1200px) {
+  .history {
+    margin-top: 60px;
+  }
+
+  .history__title {
+    font-size: 70px;
+  }
+
+  .history__flow {
+    margin-top: 30px;
+  }
+
+  .history__row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .history__card {
+    flex: 0 0 calc(50% - 12px);
+  }
+
+  .history__row--second {
+    margin-top: 24px;
+  }
+
+  /* На узких экранах линии-стрелки не рисуем */
+  .history__line {
+    display: none;
+  }
+}
+
+/* Телефон */
+@media (max-width: 768px) {
+  .history__title {
+    font-size: clamp(30px, 8vw, 50px);
+  }
+
+  .history__card {
+    flex: 0 0 100%;
+    padding: 20px;
+  }
+
+  .history__name {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
