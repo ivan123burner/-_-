@@ -1,0 +1,51 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-body;
+  background: linear-gradient(180deg, $color-bg-top 0%, $color-bg-bottom 100%);
+  color: $color-white;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+// Фон страницы «О нас» (градиент из макета)
+.page--about {
+  background: linear-gradient(180deg, #0e326e 0%, #000000 100%);
+}
+
+// Фон страницы «Вакансии» (светлый тон держится до ~46% высоты, как в макете)
+.page--careers {
+  background: linear-gradient(180deg, #95a6df 0%, #95a6df 44%, #000b2d 100%);
+}
+
+
+.container {
+  width: 100%;
+  max-width: $content-width;
+  margin: 0 auto;
+  padding: 0 20px;
+}

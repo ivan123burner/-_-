@@ -1,0 +1,17 @@
+// main.scss — точка входа препроцессора SASS
+// Структура: scss/<папка блока>/_файл.scss
+
+// Общие файлы (база)
+@import 'base/variables';
+@import 'base/base';
+
+// Компоненты (каждый блок — в своей папке)
+@import 'header/header';
+@import 'hero/hero';
+@import 'about/about';
+@import 'intro/intro';
+@import 'history/history';
+@import 'news/news';
+@import 'work/work';
+@import 'careers/careers';
+@import 'footer/footer';
