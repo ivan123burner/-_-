@@ -1,0 +1,101 @@
+
+.about {
+  position: relative;
+  z-index: 1;
+  padding-top: 136px;  
+  text-align: center;
+}
+
+.about__title {
+  max-width: 1010px;
+  margin: 0 auto;
+  padding: 0 20px;
+  font-family: $font-heading;
+  font-weight: 800;
+  font-size: 64px;
+  line-height: 1;
+  color: $color-white;
+}
+
+.about__text {
+  max-width: 1388px;
+  margin: 50px auto 0;
+  padding: 0 20px;
+  font-family: $font-body;
+  font-weight: 200;
+  font-size: 40px;
+  line-height: 1.2;
+  color: $color-white;
+}
+
+.about__button {
+  display: none;
+}
+
+// planshet < 1200px
+@media (max-width: 1200px) {
+  .about {
+    padding-top: 80px;
+  }
+
+  .about__title {
+    font-size: 44px;
+  }
+
+  .about__text {
+    margin-top: 30px;
+    font-size: 24px;
+    line-height: 1.3;
+  }
+}
+
+// tel < 768px
+@media (max-width: 768px) {
+  .about {
+    padding-top: 40px;
+    padding-bottom: 60px;
+  }
+
+  .about__title {
+    font-size: clamp(24px, 5.3vw, 40px);
+  }
+
+  .about__text {
+    margin-top: 20px;
+    font-size: clamp(16px, 2.7vw, 20px);
+    line-height: 1.2;
+  }
+
+
+  
+  .about__button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+    padding: 23px 40px;
+    border: 1px solid $color-white;
+    border-radius: $radius-outline;
+    font-family: $font-heading;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1;
+    color: $color-white;
+    transition: background 0.2s ease;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    &:active {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(1px);
+    }
+  }
+
+  .about__arrow {
+    width: 32px;
+    height: 33px;
+    transform: scaleX(-1); // в макете стрелка направлена вправо-вверх
+  }
+}
