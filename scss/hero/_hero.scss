@@ -1,0 +1,131 @@
+
+.hero {
+  position: relative;
+  z-index: 1;
+  padding-top: 64px; 
+}
+
+.hero__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: $content-width;
+  margin: 0 auto;
+  border-radius: $radius-card;
+  background: radial-gradient(circle, $color-card-start 38.5%, $color-card-end 100%);
+  overflow: hidden;
+}
+
+.hero__image {
+  width: 100%;
+  aspect-ratio: 1778 / 904;   
+  object-fit: cover;          // сохраняем пропорции, без растяжения
+  border-radius: $radius-card;
+}
+
+.hero__title {
+  max-width: 1320px;
+  margin-top: 40px;
+  padding: 0 20px;
+  font-family: $font-heading;
+  font-weight: 800;
+  font-size: 118px;
+  line-height: 1;
+  text-align: center;
+  color: $color-white;
+}
+
+// «О нас»
+.hero__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 62px;
+  margin-bottom: 75px;
+  padding: 30px 40px;
+  border: 1px solid $color-white;
+  border-radius: $radius-outline;
+  font-family: $font-heading;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 1;
+  color: $color-white;
+  transition: background 0.2s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  &:active {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(1px);
+  }
+}
+
+.hero__arrow {
+  width: 46px;
+  height: 47px;
+  transform: scaleX(-1); // в макете стрелка направлена вправо-вверх
+}
+
+// planshet> 1200px
+@media (max-width: 1200px) {
+  .hero {
+    padding-top: 40px;
+  }
+
+  .hero__card {
+    margin: 0 20px;
+    border-radius: 40px;
+  }
+
+  .hero__image {
+    border-radius: 40px;
+  }
+
+  .hero__title {
+    font-size: 70px;
+  }
+
+  .hero__button {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    padding: 20px 30px;
+    font-size: 30px;
+  }
+
+  .hero__arrow {
+    width: 32px;
+    height: 33px;
+  }
+}
+
+// tel >768px 
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 36px;
+  }
+
+  .hero__card {
+    margin: 0 28px;
+    background: none; 
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  .hero__image {
+    order: 1;           
+    border-radius: 40px;
+  }
+
+  .hero__title {
+    order: -1;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: clamp(30px, 8vw, 60px);
+  }
+
+  .hero__button {
+    display: none; 
+  }
+}
