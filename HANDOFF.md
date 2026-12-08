@@ -30,18 +30,25 @@
 ```
 gran-gaming/
 ├── index.html
+├── about.html
+├── careers.html
+├── news.html                 (страница новостей)
 ├── css/main.css              (компилируемый результат, не править руками)
 ├── scss/
 │   ├── main.scss             (точка входа, @import путей)
 │   ├── base/_variables.scss  (цвета, шрифты, размеры из Figma)
-│   ├── base/_base.scss       (сброс, фон страницы; круги УДАЛЕНЫ полностью)
-│   ├── header/_header.scss
-│   ├── hero/_hero.scss
-│   └── about/_about.scss
-└── img/                      (logo, gamepad, arrow, menu — скачаны из Figma)
+│   ├── base/_base.scss       (сброс, фон страниц; круги УДАЛЕНЫ полностью)
+│   ├── header/ hero/ about/ intro/ history/
+│   ├── news/                 (секция «Все новости» на ГЛАВНОЙ)
+│   ├── work/ careers/ newspage/ footer/
+│   └── newspage/_newspage.scss (страница news.html: news-head, newsfeed,
+│                                ncard, videonews, upcoming)
+└── img/                      (иконки и картинки из Figma)
 ```
 
-ПОРЯДОК @import в main.scss: base/variables, base/base, header/header, hero/hero, about/about (+ новые блоки добавлять сюда).
+ПОРЯДОК @import в main.scss: base/variables, base/base, header/header, hero/hero,
+about/about, intro/intro, history/history, news/news, work/work, careers/careers,
+newspage/newspage, footer/footer (+ новые блоки добавлять сюда).
 
 ## 4. Что СДЕЛАНО (проверено скриншотами на 1920/804/375)
 
@@ -164,10 +171,29 @@ gran-gaming/
     с макета вакансий) — уточнить у заказчика, если имелся в виду другой стиль.
 15. **Ссылки хедера**: ИГРЫ→index.html, О НАС→about.html, КАРЬЕРА→careers.html на всех трёх
     страницах (без target — в текущей вкладке), КОНТАКТЫ пока «#».
+16. **Страница news.html** (НОВОСТИ, фрейм 343:1481) — блок `newspage/`:
+    - Фон `.page--news` #030E1D→#002358. Заголовок «НОВОСТИ» в рамке 1px #4B8DEA
+      (Calibri 800 128/140) + подзаголовок Inter 32/39.
+    - `.newsfeed` (max-width 1821 = 1781+2×20): ряд grid 864fr/871fr gap 46 —
+      синяя карточка #3C6CB2 (картинка 452) + колонка: «кроссовер» (картинка 561,
+      h333) и twitch (картинка 374, h272); сетка 2 колонки gap 47/50 — 4 карточки
+      h272 + широкая h272 (картинки 374/484), карточки #000 r50.
+    - `.videonews`: заголовок Calibri 800 96/105, текст Calibri 400 40/44,
+      плеер #FF9191 r60 padding 23, превью aspect 1735/1011 r60, play 442 по центру,
+      YouTube-круг 360 справа снизу.
+    - `.upcoming`: градиент 90deg #007E5A→#A49A60 49%→#009398 r60, текст Calibri 400 32/40,
+      2 кнопки #365888 r12 (стрелка rotate(-47deg) → ↗), «Вернуться вверх» #0046AA 525×96
+      (стрелка rotate(-90deg) → ↑, href="#" — нативный скролл, без JS).
+    - Футер на news без margin-top 117 (в макете сразу за контентом).
+    - Проверено: 1920/1600/375 — скролл-шахты нет, мусора под футером нет, шапка/футер
+      общие. Кнопка «Все новости» на главной ведёт на news.html.
+    - Замеры 1920: лента y547 ✓, сетка y1249 ✓, «Видео-новости» y2209 ✓; ниже −38px —
+      Calibri уже Besley (описание видео на строку короче), это следствие замены шрифта.
 
 ## 6а. Что ОСТАЛОСЬ сделать
 
-1. Страница news.html (фрейм НОВОСТИ 343:1481); about.html и careers.html — ГОТОВЫ
+1. ~~Страница news.html~~ **ГОТОВА** (фрейм НОВОСТИ 343:1481); index, about, careers,
+   news — все четыре страницы сделаны.
 2. Сверка пиксель-перфект новых секций с макетом по мере возможности (отступы в т.ч.)
 3. ~~Загрузка на GitHub~~ **ГОТОВО**: https://github.com/ivan123burner/-_- (ветка `main`).
    Коммиты сделаны по компонентно — по одному на каждый блок scss (base, header, hero,
