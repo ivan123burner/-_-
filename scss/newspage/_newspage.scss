@@ -1,0 +1,562 @@
+// ============================================================
+// newpage — страница «НОВОСТИ» (news.html, фрейм 343:1481)
+// Секции: news-head, newsfeed, videonews, upcoming
+// ============================================================
+
+// ---------- Заголовок страницы ----------
+.news-head {
+  text-align: center;
+
+  &__title {
+    display: inline-block;
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #4b8dea;
+    font-family: $font-heading;
+    font-weight: 800;
+    font-size: 128px;
+    line-height: 140px;
+    color: $color-white;
+  }
+
+  &__lead {
+    max-width: 1512px;
+    margin: 41px auto 0;
+    padding: 0 10px;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 39px;
+    color: $color-white;
+  }
+}
+
+// ---------- Лента новостей ----------
+.newsfeed {
+  max-width: 1821px; // 1781px макета + 2×20px внутренних отступов
+  margin: 77px auto 0;
+  padding: 0 20px;
+
+  &__row {
+    display: grid;
+    grid-template-columns: 864fr 871fr;
+    gap: 46px;
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: 49px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 47px;
+    row-gap: 50px;
+    margin-top: 48px;
+  }
+}
+
+// ---------- Карточка новости (общая) ----------
+.ncard {
+  background: $color-card-start;
+  border-radius: 50px;
+  overflow: hidden;
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__date {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 24px;
+    color: $color-white;
+  }
+
+  &__text {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 37px;
+    color: $color-white;
+  }
+}
+
+// -- Большая синяя карточка (вертикальная)
+.ncard--feature {
+  display: flex;
+  flex-direction: column;
+  background: #3c6cb2;
+
+  .ncard__image {
+    height: 452px;
+    flex-shrink: 0;
+  }
+
+  .ncard__body {
+    padding: 48px 76px 49px;
+  }
+
+  .ncard__text {
+    line-height: 29px;
+  }
+}
+
+// -- Карточка «Громкий кроссовер» (картинка слева, узкий текст)
+.ncard--cross {
+  display: flex;
+  height: 333px;
+
+  .ncard__image {
+    width: 561px;
+    flex-shrink: 0;
+  }
+
+  .ncard__body {
+    flex: 1;
+    padding: 37px 22px 30px 21px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .ncard__text {
+    margin-top: 10px;
+    font-size: 24px;
+    line-height: 29px;
+  }
+}
+
+// -- Карточка Twitch / сетки (картинка 374px слева)
+.ncard--twitch,
+.ncard--media {
+  display: flex;
+  height: 272px;
+
+  .ncard__image {
+    width: 374px;
+    flex-shrink: 0;
+  }
+
+  .ncard__body {
+    flex: 1;
+    padding: 10px 10px 10px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+// -- Широкая карточка в сетке (во всю ширину)
+.ncard--wide {
+  display: flex;
+  height: 272px;
+  grid-column: 1 / -1;
+
+  .ncard__image {
+    width: 484px;
+    flex-shrink: 0;
+  }
+
+  .ncard__body {
+    flex: 1;
+    padding: 10px 0 10px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .ncard__text {
+    line-height: 29px;
+  }
+}
+
+// ---------- Видео-новости ----------
+.videonews {
+  max-width: 1821px; // 1781px макета + 2×20px внутренних отступов
+  margin: 44px auto 0;
+  padding: 0 20px;
+
+  &__title {
+    margin: 0 0 26px;
+    font-family: $font-heading;
+    font-weight: 800;
+    font-size: 96px;
+    line-height: 105px;
+    text-align: center;
+    color: $color-white;
+  }
+
+  &__text {
+    margin: 0 4px 30px;
+    font-family: $font-heading;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 44px;
+    color: $color-white;
+  }
+
+  &__player {
+    position: relative;
+    background: #ff9191;
+    border-radius: 60px;
+    padding: 23px;
+  }
+
+  &__preview {
+    width: 100%;
+    aspect-ratio: 1735 / 1011;
+    object-fit: cover;
+    border-radius: 60px;
+  }
+
+  &__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 442px;
+    height: 442px;
+    transform: translate(-50%, -50%);
+  }
+
+  &__badge {
+    position: absolute;
+    right: 26px;
+    bottom: 30px;
+    width: 360px;
+    height: 360px;
+  }
+}
+
+// ---------- Предстоящие новости ----------
+.upcoming {
+  max-width: 1794px; // 1754px макета + 2×20px внутренних отступов
+  margin: 80px auto 0;
+  padding: 0 20px 65px;
+
+  &__box {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    min-height: 318px;
+    padding: 40px 78px 40px 80px;
+    border-radius: 60px;
+    background: linear-gradient(90deg, #007e5a 0%, #a49a60 49%, #009398 100%);
+  }
+
+  &__text {
+    flex: 1;
+    font-family: $font-heading;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+    color: $color-white;
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 452px;
+    flex-shrink: 0;
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 81px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #365888;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 24px;
+    text-align: center;
+    color: $color-white;
+
+    .upcoming__icon {
+      transform: rotate(-47deg); // стрелка смотрит вверх-вправо, как в макете
+    }
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 525px;
+    height: 96px;
+    margin: 70px auto 0;
+    border-radius: 12px;
+    background: #0046aa;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 32px;
+    color: $color-white;
+
+    .upcoming__icon {
+      width: 46px;
+      height: 46px;
+      transform: rotate(-90deg); // стрелка смотрит вверх, как в макете
+    }
+  }
+
+  &__icon {
+    width: 41px;
+    height: 41px;
+    flex-shrink: 0;
+  }
+}
+
+// на странице новостей футер идёт сразу за контентом (в макете без отступа)
+.page--news .footer {
+  margin-top: 0;
+}
+
+// ---------- Адаптив ----------
+@media (max-width: 1200px) {
+  .news-head {
+    &__title {
+      font-size: 80px;
+      line-height: 96px;
+    }
+
+    &__lead {
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+
+  .newsfeed {
+    &__row {
+      grid-template-columns: 1fr;
+    }
+
+    &__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ncard--cross,
+  .ncard--twitch,
+  .ncard--media,
+  .ncard--wide {
+    .ncard__image {
+      width: 45%;
+    }
+  }
+
+  .videonews {
+    &__title {
+      font-size: 64px;
+      line-height: 72px;
+    }
+
+    &__text {
+      font-size: 28px;
+      line-height: 34px;
+    }
+
+    &__player {
+      padding: 14px;
+      border-radius: 40px;
+    }
+
+    &__preview {
+      border-radius: 40px;
+    }
+
+    &__play {
+      width: 260px;
+      height: 260px;
+    }
+
+    &__badge {
+      width: 200px;
+      height: 200px;
+      right: 20px;
+      bottom: 24px;
+    }
+  }
+
+  .upcoming {
+    &__box {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 32px;
+      padding: 40px;
+    }
+
+    &__text {
+      font-size: 26px;
+      line-height: 34px;
+    }
+
+    &__actions {
+      width: 100%;
+    }
+
+    &__button {
+      height: 72px;
+    }
+
+    &__top {
+      width: 100%;
+      max-width: 525px;
+      font-size: 26px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .news-head {
+    &__title {
+      font-size: 48px;
+      line-height: 60px;
+      padding: 8px;
+    }
+
+    &__lead {
+      margin-top: 24px;
+      font-size: 17px;
+      line-height: 25px;
+      padding: 0;
+    }
+  }
+
+  .newsfeed {
+    margin-top: 32px;
+    padding: 0 16px;
+
+    &__grid {
+      margin-top: 24px;
+      row-gap: 24px;
+    }
+
+    &__col {
+      gap: 24px;
+    }
+  }
+
+  .ncard {
+    border-radius: 24px;
+
+    &__text {
+      font-size: 17px;
+      line-height: 26px;
+      margin-top: 12px;
+    }
+
+    &__date {
+      font-size: 15px;
+      line-height: 20px;
+    }
+  }
+
+  // на узком экране карточки становятся вертикальными
+  .ncard--feature,
+  .ncard--cross,
+  .ncard--twitch,
+  .ncard--media,
+  .ncard--wide {
+    flex-direction: column;
+    height: auto;
+
+    .ncard__image {
+      width: 100%;
+      height: 200px;
+    }
+
+    .ncard__body {
+      padding: 20px;
+    }
+
+    .ncard__text {
+      line-height: 26px;
+    }
+  }
+
+  .videonews {
+    margin-top: 32px;
+    padding: 0 16px;
+
+    &__title {
+      font-size: 36px;
+      line-height: 44px;
+      margin-bottom: 16px;
+    }
+
+    &__text {
+      font-size: 20px;
+      line-height: 26px;
+      margin: 0 0 20px;
+    }
+
+    &__player {
+      padding: 8px;
+      border-radius: 24px;
+    }
+
+    &__preview {
+      border-radius: 24px;
+    }
+
+    &__play {
+      width: 130px;
+      height: 130px;
+    }
+
+    &__badge {
+      width: 110px;
+      height: 110px;
+      right: 12px;
+      bottom: 14px;
+    }
+  }
+
+  .upcoming {
+    margin-top: 40px;
+    padding: 0 16px 40px;
+
+    &__box {
+      min-height: 0;
+      padding: 28px 20px;
+      border-radius: 32px;
+    }
+
+    &__text {
+      font-size: 19px;
+      line-height: 27px;
+    }
+
+    &__actions {
+      gap: 20px;
+    }
+
+    &__button {
+      height: 64px;
+      font-size: 18px;
+    }
+
+    &__top {
+      height: 72px;
+      margin-top: 40px;
+      font-size: 22px;
+    }
+
+    &__icon {
+      width: 28px;
+      height: 28px;
+    }
+  }
+
+  .upcoming__top .upcoming__icon {
+    width: 32px;
+    height: 32px;
+  }
+}
