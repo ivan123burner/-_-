@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gran Gaming — новости</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page page--news">
+
+    <!-- Хедер (скопирован с главной) -->
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="index.html">
+          <img src="img/logo.png" alt="Логотип Gran Gaming">
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__item"><a class="header__link" href="index.html">ИГРЫ</a></li>
+            <li class="header__item"><a class="header__link" href="about.html">О НАС</a></li>
+            <li class="header__item"><a class="header__link" href="careers.html">КАРЬЕРА</a></li>
+            <li class="header__item"><a class="header__link" href="#">КОНТАКТЫ</a></li>
+          </ul>
+        </nav>
+
+        <a class="header__button" href="#">Скачать Game Center</a>
+
+        <a class="header__menu" href="#">
+          <img src="img/menu.png" alt="Открыть меню">
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Заголовок страницы -->
+      <section class="news-head">
+        <h1 class="news-head__title">НОВОСТИ</h1>
+        <p class="news-head__lead">
+          Будьте в курсе всех патчей, киберспортивных турниров и закрытых анонсов.
+          В этом разделе мы собираем самые важные события нашей игровой экосистемы —
+          от масштабных обновлений до эксклюзивных видео-материалов.
+        </p>
+      </section>
+
+      <!-- Лента новостей -->
+      <section class="newsfeed">
+
+        <!-- Верхний ряд: большая карточка + колонка -->
+        <div class="newsfeed__row">
+
+          <article class="ncard ncard--feature">
+            <img class="ncard__image" src="img/np-loc.png" alt="Новая локация">
+            <div class="ncard__body">
+              <span class="ncard__date">29.06.2026</span>
+              <p class="ncard__text">Голос комьюнити: разработчики сообщили о выходе новой локации опираясь на ваши отзывы в соц-сетях</p>
+            </div>
+          </article>
+
+          <div class="newsfeed__col">
+
+            <article class="ncard ncard--cross">
+              <img class="ncard__image" src="img/np-cross.png" alt="Рок-кроссовер">
+              <div class="ncard__body">
+                <span class="ncard__date">30.06.2026</span>
+                <p class="ncard__text">Громкий кроссовер: легендарный рок-драйв уже в Gran Gaming!<br>Встречайте самую огненную коллаборацию этого года!</p>
+              </div>
+            </article>
+
+            <article class="ncard ncard--twitch">
+              <img class="ncard__image" src="img/np-twitch.png" alt="Twitch">
+              <div class="ncard__body">
+                <span class="ncard__date">30.06.2026</span>
+                <p class="ncard__text">Новый официальный Twitch канал. Различные ивенты и обновления теперь можно наблюдать на прямой трансляции.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Сетка карточек -->
+        <div class="newsfeed__grid">
+
+          <article class="ncard ncard--media">
+            <img class="ncard__image" src="img/np-esports.png" alt="Киберспорт">
+            <div class="ncard__body">
+              <span class="ncard__date">29.06.2026</span>
+              <p class="ncard__text">Aero Strike официально включен в программу Международных киберспортивных игр</p>
+            </div>
+          </article>
+
+          <article class="ncard ncard--media">
+            <img class="ncard__image" src="img/np-anime.png" alt="Аниме-сериал">
+            <div class="ncard__body">
+              <span class="ncard__date">15.04.2026</span>
+              <p class="ncard__text">Кроссовер года: В Neon City стартовало эксклюзивное событие по мотивам популярного аниме-сериала</p>
+            </div>
+          </article>
+
+          <article class="ncard ncard--media">
+            <img class="ncard__image" src="img/np-winter.png" alt="Зимнее обновление">
+            <div class="ncard__body">
+              <span class="ncard__date">17.12.2025</span>
+              <p class="ncard__text">Большое зимнее обновление: В Age of Vanguard пришел сезон «Полярный шторм»</p>
+            </div>
+          </article>
+
+          <article class="ncard ncard--media">
+            <img class="ncard__image" src="img/np-ascend.png" alt="Дополнение «Восхождение»">
+            <div class="ncard__body">
+              <span class="ncard__date">20.05.2026</span>
+              <p class="ncard__text">Разработчики анонсировали масштабное сюжетное дополнение «Восхождение» и новую фракцию</p>
+            </div>
+          </article>
+
+          <article class="ncard ncard--wide">
+            <img class="ncard__image" src="img/np-tank.png" alt="Ледовое побоище">
+            <div class="ncard__body">
+              <span class="ncard__date">17.12.2025</span>
+              <p class="ncard__text">Большой ледовый заезд! В Steel Front стартовало эксклюзивное событие «Ледовое побоище» в коллаборации с Международной хоккейной лигой. Выполняйте боевые задачи на обновленных аренах, зарабатывайте уникальный камуфляж «Polar Bears» и открывайте тематический стиль для вашей техники. Время выходить на лед!</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Видео-новости -->
+      <section class="videonews">
+        <h2 class="videonews__title">Видео-новости</h2>
+
+        <div class="videonews__frame">
+          <p class="videonews__text">
+            28.05.26<br>
+            Дневники разработки: Опубликован официальный геймплейный трейлер предстоящего
+            обновления для Steel Front. Взгляните на новые карты, механики и боевую
+            технику в действии!
+          </p>
+
+          <div class="videonews__player">
+            <img class="videonews__preview" src="img/np-video.png" alt="Трейлер обновления Steel Front">
+            <img class="videonews__play" src="img/np-play.png" alt="">
+            <img class="videonews__badge" src="img/np-corner.png" alt="">
+          </div>
+        </div>
+      </section>
+
+      <!-- Предстоящие новости -->
+      <section class="upcoming">
+        <div class="upcoming__box">
+          <p class="upcoming__text">
+            Вы просмотрели все актуальные записи. Наша команда уже работает над
+            следующими патчами, геймплейными трейлерами и ивентами. Включайте
+            уведомления и подписывайтесь на наши социальные сети, чтобы первыми
+            получать инсайды и не пропустить старт новых турниров!
+          </p>
+
+          <div class="upcoming__actions">
+            <a class="upcoming__button" href="#">
+              Подписаться на обновления
+              <img class="upcoming__icon" src="img/np-arrow.png" alt="">
+            </a>
+            <a class="upcoming__button" href="#">
+              Присоединиться к Discord
+              <img class="upcoming__icon" src="img/np-arrow.png" alt="">
+            </a>
+          </div>
+        </div>
+
+        <a class="upcoming__top" href="#">
+          Вернуться вверх
+          <img class="upcoming__icon" src="img/np-arrow.png" alt="">
+        </a>
+      </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="footer__inner">
+
+        <div class="footer__brand">
+          <img class="footer__logo" src="img/logo.png" alt="Логотип Gran Gaming">
+          <span class="footer__name">Gran Gaming</span>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Ссылки</h4>
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#">Центр поддержки</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">политика конфидециальности</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Gran Game Center</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Контакты</h4>
+          <ul class="footer__list">
+            <li class="footer__contact"><img src="img/icon-phone.png" alt="Телефон">+375 (44) 747-65-58</li>
+            <li class="footer__contact"><img src="img/icon-email.png" alt="Почта">Grangamesup@gmail.com</li>
+            <li class="footer__contact"><img src="img/icon-place.png" alt="Адрес">Владислава Сырокомли 12</li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Соц-сети</h4>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-instagram.png" alt="">GraaanGames.oficial</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-facebook.png" alt="">GGoficial</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__social" href="#"><img src="img/icon-telegram.png" alt="">GGchanel.ofic</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
