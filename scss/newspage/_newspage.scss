@@ -1,6 +1,6 @@
 // ============================================================
-// newpage — страница «НОВОСТИ» (news.html, фрейм 343:1481)
-// Секции: news-head, newsfeed, videonews, upcoming
+// newspage — страница «НОВОСТИ» (news.html)
+// Блоки: news-head, newsfeed, ncard, videonews, upcoming
 // ============================================================
 
 // ---------- Заголовок страницы ----------
@@ -12,7 +12,7 @@
     margin: 0;
     padding: 10px;
     font-family: $font-heading;
-    font-weight: 800;
+    font-weight: $fw-extrabold;
     font-size: 128px;
     line-height: 140px;
     color: $color-white;
@@ -23,7 +23,7 @@
     margin: 41px auto 0;
     padding: 0 10px;
     font-size: 32px;
-    font-weight: 400;
+    font-weight: $fw-regular;
     line-height: 39px;
     color: $color-white;
   }
@@ -70,7 +70,7 @@
 
   &__date {
     font-size: 20px;
-    font-weight: 300;
+    font-weight: $fw-light;
     line-height: 24px;
     color: $color-white;
   }
@@ -78,7 +78,7 @@
   &__text {
     margin-top: 20px;
     font-size: 24px;
-    font-weight: 300;
+    font-weight: $fw-light;
     line-height: 37px;
     color: $color-white;
   }
@@ -88,7 +88,7 @@
 .ncard--feature {
   display: flex;
   flex-direction: column;
-  background: #3c6cb2;
+  background: $color-news-feature;
 
   .ncard__image {
     height: 452px;
@@ -134,6 +134,7 @@
 .ncard--media {
   display: flex;
   height: 272px;
+  min-height: 272px;
 
   .ncard__image {
     width: 374px;
@@ -153,6 +154,7 @@
 .ncard--wide {
   display: flex;
   height: 272px;
+  min-height: 272px;
   grid-column: 1 / -1;
 
   .ncard__image {
@@ -182,7 +184,7 @@
   &__title {
     margin: 0 0 26px;
     font-family: $font-heading;
-    font-weight: 800;
+    font-weight: $fw-extrabold;
     font-size: 96px;
     line-height: 105px;
     text-align: center;
@@ -192,7 +194,7 @@
   &__text {
     margin: 0 4px 30px;
     font-family: $font-heading;
-    font-weight: 400;
+    font-weight: $fw-regular;
     font-size: 40px;
     line-height: 44px;
     color: $color-white;
@@ -200,7 +202,7 @@
 
   &__player {
     position: relative;
-    background: #ff9191;
+    background: $color-print;
     border-radius: 60px;
     padding: 23px;
   }
@@ -228,13 +230,13 @@
     min-height: 318px;
     padding: 40px 78px 40px 80px;
     border-radius: 60px;
-    background: linear-gradient(90deg, #007e5a 0%, #a49a60 49%, #009398 100%);
+    background: linear-gradient(90deg, #007E5A 0%, #A49A60 49%, #009398 100%);
   }
 
   &__text {
     flex: 1;
     font-family: $font-heading;
-    font-weight: 400;
+    font-weight: $fw-regular;
     font-size: 32px;
     line-height: 40px;
     color: $color-white;
@@ -256,15 +258,15 @@
     height: 81px;
     padding: 20px;
     border-radius: 12px;
-    background: #365888;
+    background: $color-btn-upcoming;
     font-size: 24px;
-    font-weight: 800;
+    font-weight: $fw-extrabold;
     line-height: 24px;
     text-align: center;
     color: $color-white;
 
     .upcoming__icon {
-      transform: rotate(-47deg); // стрелка смотрит вверх-вправо, как в макете
+      transform: rotate(-47deg); // стрелка смотрит вверх-вправо
     }
   }
 
@@ -277,16 +279,16 @@
     height: 96px;
     margin: 70px auto 0;
     border-radius: 12px;
-    background: #0046aa;
+    background: $color-btn-top;
     font-size: 32px;
-    font-weight: 800;
+    font-weight: $fw-extrabold;
     line-height: 32px;
     color: $color-white;
 
     .upcoming__icon {
       width: 46px;
       height: 46px;
-      transform: rotate(-90deg); // стрелка смотрит вверх, как в макете
+      transform: rotate(-90deg); // стрелка смотрит вверх
     }
   }
 
@@ -303,7 +305,20 @@
 }
 
 // ---------- Адаптив ----------
-@media (max-width: 1200px) {
+// Средний десктоп (1200px < ширина < 1600px)
+// Текст в карточках фиксированной высоты не влезает — разрешаем
+// карточкам подрастать за счёт текста, а не обрезать его
+@media (max-width: 1599px) and (min-width: $bp-tablet + 1px) {
+  .ncard--cross,
+  .ncard--twitch,
+  .ncard--media,
+  .ncard--wide {
+    height: auto;
+  }
+}
+
+// Планшет (≤1200px)
+@media (max-width: $bp-tablet) {
   .news-head {
     &__title {
       font-size: 80px;
@@ -330,9 +345,22 @@
   .ncard--twitch,
   .ncard--media,
   .ncard--wide {
+    height: auto; // если текст не помещается — карточка подрастает, а не обрезает текст
+
     .ncard__image {
       width: 45%;
+      height: auto; // во flex-строке картинка тянется по высоте карточки
     }
+  }
+
+  .ncard--cross {
+    min-height: 333px;
+  }
+
+  .ncard--twitch,
+  .ncard--media,
+  .ncard--wide {
+    min-height: 272px;
   }
 
   .videonews {
@@ -385,7 +413,8 @@
   }
 }
 
-@media (max-width: 768px) {
+// Телефон (≤768px)
+@media (max-width: $bp-mobile) {
   .news-head {
     &__title {
       font-size: 48px;
@@ -438,6 +467,7 @@
   .ncard--wide {
     flex-direction: column;
     height: auto;
+    min-height: 0;
 
     .ncard__image {
       width: 100%;

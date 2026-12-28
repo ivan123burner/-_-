@@ -1,24 +1,73 @@
+// =============================================
+// Переменные проекта (цвета, шрифты, размеры)
+// =============================================
 
-// Цвета
-$color-bg-top: #0C2E65;      
-$color-bg-bottom: #04132B;    
-$color-header: #B8D3FF;      
-$color-nav-text: #04132B;     
-$color-button: #013278;     
-$color-button-hover: #0246A8; 
+// Цвета 
+$color-bg-top: #0C2E65;        // верх фонового градиента (главная)
+$color-bg-bottom: #04132B;     // низ фонового градиента
+$color-header: #B8D3FF;        // хедер и футер
+$color-nav-text: #04132B;      // текст меню и футера
+$color-button: #013278;        // основная синяя кнопка
+$color-button-hover: #0246A8;
 $color-button-active: #01255A;
-$color-white: #FFFFFF;        
-$color-card-start: #000000;   
-$color-card-end: #212121;     
+$color-white: #FFFFFF;
+$color-black: #000000;
+$color-card-start: #000000;    // карточка hero: центр радиального градиента
+$color-card-end: #212121;      // карточка hero: край градиента
 
-// Шрифты
+// акценты
+$color-accent: #F48245;        // оранжевые кнопки
+$color-accent-hover: #F69260;
+$color-blue: #023279;          // синие кнопки/карточки в секциях
+$color-blue-light: #95A6DF;    // светло-синий (фон вакансий, карточки)
+$color-blue-soft: #8BBAFF;     // градиент карточек ценностей
+$color-blue-mid: #4B8DEA;      // градиент карточек ценностей
+
+// фоны страниц
+$color-about-top: #0E326E;
+$color-about-bottom: #000000;
+$color-careers-bottom: #000B2D;
+$color-news-top: #030E1D;
+$color-news-bottom: #002358;
+$color-news-block: #141414;    // сплошной фон секции «Все новости»
+$color-news-feature: #3C6CB2;  // синяя карточка новостей
+
+// прочие
+$color-pill: #A6C1E8;          // пилюли соцсетей в футере
+$color-pill-hover: #8FB3E0;
+$color-print: #FF9191;         // рамка видео-плеера
+$color-btn-upcoming: #365888;  // кнопки блока upcoming
+$color-btn-top: #0046AA;       // кнопка «Вернуться вверх»
+$color-text-muted: #999999;    // placeholder поиска вакансий
+$color-text-dark: #333333;
+$color-text-light: #F5F5F5;
+$color-gray: #898C97;
+$color-red: #741F28;           // фон широких карточек вакансий (--red)
+
+// Шрифты 
+// Заголовки: Calibri
 $font-heading: Calibri, 'Carlito', 'Segoe UI', sans-serif;
+// Текст: Inter
 $font-body: 'Inter', sans-serif;
 
-//размеры
+// Начертания Inter
+$fw-extralight: 200;
+$fw-light: 300;
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+$fw-extrabold: 800;
+
+//  Размеры 
 $design-width: 1920px;
-$content-width: 1778px;      
+$content-width: 1778px;        // ширина контента на десктопе
 $header-height: 150px;
-$radius-card: 80px;          
-$radius-button: 16px;         
-$radius-outline: 24px;         
+$radius-card: 80px;
+$radius-card-mobile: 24px;     // скругление карточек на телефоне
+$radius-button: 16px;
+$radius-outline: 24px;
+
+//  Брейкпоинты 
+$bp-tablet: 1200px;            // планшет: ≤1200px
+$bp-mobile: 768px;             // телефон: ≤768px

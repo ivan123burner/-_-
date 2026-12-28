@@ -1,18 +1,31 @@
+// ============================================================
 // main.scss — точка входа препроцессора SASS
 // Структура: scss/<папка блока>/_файл.scss
+// Порядок: база → блоки главной → блоки внутренних страниц → общий футер
+// ============================================================
 
-// Общие файлы (база)
+// База (переменные, сброс, фоны страниц)
 @import 'base/variables';
 @import 'base/base';
 
-// Компоненты (каждый блок — в своей папке)
+// Сквозные блоки
 @import 'header/header';
+
+// Главная страница
 @import 'hero/hero';
 @import 'about/about';
-@import 'intro/intro';
-@import 'history/history';
 @import 'news/news';
 @import 'work/work';
+
+// Страница «О нас»
+@import 'intro/intro';
+@import 'history/history';
+
+// Страница «Вакансии»
 @import 'careers/careers';
+
+// Страница «Новости»
 @import 'newspage/newspage';
+
+// Общий футер (подключается последним — его переопределения важнее)
 @import 'footer/footer';
